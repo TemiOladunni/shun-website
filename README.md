@@ -48,3 +48,7 @@ British/Nigerian English. Plain, human wording. No pricing, ownership or money-m
 ## Campus Leads (draft decisions)
 
 Semester cohorts of 4 to 6 months, 2 to 3 student leads per campus (18+, enrolled), three squads (Community and Spaces, Campus events, Content and social), at least one event per campus each semester, tracked invite codes, monthly masterclasses and a Demo Day. Public universities and polytechnics only at first; private universities later. Perks, amounts, pilot campuses and who signs references are all marked draft.
+
+## Hosting on Netlify
+
+No build step. `netlify.toml` publishes the `site` folder. `site/_redirects` makes the main address open `home.html`. The config also sends a noindex header so the drafts stay out of search engines; remove it at launch. When the developer builds the real site, rename `home.html` to `index.html`.
