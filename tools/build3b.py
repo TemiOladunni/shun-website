@@ -32,7 +32,7 @@ amb=f'''<section class="band" id="spotlight" style="padding-top:28px"><div class
   <div style="margin-top:20px">{sub('Your email address','Send me the Digest')}</div>
   <p style="margin:12px 0 0;font-size:.85rem;color:var(--ink-soft)">One email a month. Unsubscribe whenever you like.</p>
   <div class="issues"><a href="#"><span>[Month] issue</span><span style="color:var(--teal)">Read</span></a><a href="#"><span>[Month] issue</span><span style="color:var(--teal)">Read</span></a></div>
-  <p style="margin-top:12px">{S('Who receives it, and how it is sent, to be agreed. Could be sent from MailerLite')}</p></div>
+  <p style="margin-top:12px">{S('Who receives it, and how it is sent, to be agreed')}</p></div>
  <div class="paper"><small>THE AMBASSADORS' DIGEST &middot; [MONTH YEAR]</small><h4>This month at SHUN</h4>
   <ol><li>Ambassador of the month</li><li>New on the app</li><li>Jobs worth sharing this month</li><li>Events coming up</li><li>Campus corner: news from Covenant, UNILAG and Babcock</li><li>Your one task for the month</li></ol></div>
 </div></div></section>
