@@ -219,6 +219,21 @@ html{scroll-behavior:smooth}
  .topbar.open .dd>a::after{display:none}
 }
 @media(max-width:480px){.nav .btn{padding:10px 14px;font-size:.85rem}.totop{right:14px;bottom:16px}}
+
+@media(max-width:700px){.sub-strip{padding:26px 22px}.sub-strip form{width:100%}.sub-strip input{min-width:0;width:100%}}
+@media(max-width:480px){html,body{overflow-x:clip}.stage{overflow:hidden}}
+/* mobile polish */
+@media(min-width:961px){[style*="--gtc"]{grid-template-columns:var(--gtc)}}
+@media(max-width:960px){
+ .timeline{grid-template-columns:1fr !important;border-top:0 !important;border-left:3px solid var(--teal);margin-left:10px;margin-top:28px}
+ .timeline div{padding:0 0 28px 26px !important}
+ .timeline div:last-child{padding-bottom:0 !important}
+ .timeline div::before{top:3px !important;left:-11px !important}
+}
+@media(max-width:560px){
+ .card .btn,.card .btn-teal{max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center}
+ .wrap{overflow-wrap:break-word}
+}
 </style></head>
 <body>
 <div class="note-fixed">Mockup for the developer. The SHUN logo is in place. The yellow tags mark new or draft items.</div>
